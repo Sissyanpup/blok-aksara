@@ -2,9 +2,9 @@
 
 ![Blok Aksara: make a font, block by block](images/banner-en.png)
 
-# Blok Aksara
+# Blok Aksara: Blocky Font Maker
 
-**A block-by-block letter editor for Windows and Android.** Stack squares, slants, and curves on a grid, refine them with a vector pen, and export your letters as SVG or as a font.
+**Blok Aksara is an offline font maker for Windows and Android.** Draw blocky, pixel-style, or modular letters on a grid, refine them with a vector pen, and export them as SVG or as an OTF font. It works for Latin, Sundanese, Arabic, and scripts you invent yourself.
 
 <a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-en.png" width="300" alt="Download for Windows"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-en.png" width="300" alt="Download for Android"></a>
 
@@ -90,6 +90,14 @@ Version numbers follow the Android app. The Windows ZIP in this folder has the s
 - **Windows:** extract the new ZIP into a new folder, then copy `blok-aksara\dokumen` from the old version into the new one.
 
 To move drawings between a PC and a phone, choose **Export → Blok (.blok)** and open the file with **Import** on the other device.
+
+## Questions
+
+**What kind of fonts can I make?** Blocky display fonts, pixel-style fonts, modular and geometric lettering, logos, and alphabets for constructed languages or fictional worlds.
+
+**Can I make a Sundanese or Arabic font?** You can draw every letter, with the letter list ready, and export SVG. Turning those into an installable font needs a separate font editor for now. Latin letters export straight to OTF.
+
+**Is this related to Unicode blocks or lists of Indonesian scripts?** No. *Blok* means block and *aksara* means script or letters in Indonesian. Here it is the name of a font creator app.
 
 ## Credits
 

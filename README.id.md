@@ -2,9 +2,9 @@
 
 ![Blok Aksara: bikin font, kotak demi kotak](images/banner-id.png)
 
-# Blok Aksara
+# Blok Aksara: Aplikasi Pembuat Font Kotak
 
-**Editor huruf per kotak untuk Windows dan Android.** Susun kotak, bidang miring, dan lengkung di atas grid, haluskan dengan pena vektor, lalu ekspor hurufmu sebagai SVG atau font.
+**Blok Aksara adalah aplikasi pembuat font (font maker) untuk Windows dan Android, tanpa internet.** Gambar huruf kotak, bergaya piksel, atau modular di atas grid, haluskan dengan pena vektor, lalu ekspor sebagai SVG atau font OTF. Bisa untuk huruf Latin, aksara Sunda, Arab, dan aksara buatanmu sendiri.
 
 <a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-id.png" width="300" alt="Unduh untuk Windows"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-id.png" width="300" alt="Unduh untuk Android"></a>
 
@@ -90,6 +90,14 @@ Nomor versi mengikuti aplikasi Android. ZIP Windows di folder ini fiturnya sama 
 - **Windows:** ekstrak ZIP baru ke folder baru, lalu salin `blok-aksara\dokumen` dari versi lama ke versi baru.
 
 Untuk memindahkan gambar antara PC dan HP, pilih **Ekspor → Blok (.blok)**, lalu buka filenya lewat **Impor** di perangkat satunya.
+
+## Pertanyaan
+
+**Font seperti apa yang bisa dibuat?** Font judul yang tebal dan kotak, font bergaya piksel, huruf modular dan geometris, logo, sampai aksara untuk bahasa atau dunia fiksi buatanmu.
+
+**Bisa membuat font aksara Sunda atau Arab?** Semua hurufnya bisa digambar karena daftarnya sudah tersedia, lalu diekspor sebagai SVG. Untuk menjadikannya font yang bisa dipasang, saat ini masih perlu editor font lain. Huruf Latin bisa langsung diekspor ke OTF.
+
+**Apakah ini daftar aksara Nusantara atau blok Unicode?** Bukan. Blok Aksara adalah nama aplikasi untuk membuat font dari susunan balok.
 
 ## Kredit
 
