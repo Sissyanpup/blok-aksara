@@ -1,0 +1,28 @@
+# Dokumen pribadi. Hapus baris *.blok bila ingin membagikan contoh gambar.
+*.blok
+*.blok.baru
+*.db
+dokumen/
+
+# Hasil ekstrak ZIP saat mencoba aplikasinya
+/BlokAksara/
+/BlokAksara-Windows/
+
+# Kunci penanda tangan APK dan rahasia lain: jangan pernah diunggah
+*.keystore
+*.jks
+key.properties
+.env
+.env.*
+
+# Berkas sementara dan bawaan sistem
+*.tmp
+*.bak
+*.log
+~$*
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+.DS_Store
+.vscode/
+.idea/
