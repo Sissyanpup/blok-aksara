@@ -4,9 +4,9 @@
 
 # Blok Aksara: Blocky Font Maker
 
-**Blok Aksara is an offline font maker for Windows and Android.** Draw blocky, pixel-style, or modular letters on a grid, refine them with a vector pen, and export them as SVG or as an OTF font. It works for Latin, Sundanese, Arabic, and scripts you invent yourself.
+**Blok Aksara is an offline font maker for Windows, Linux, and Android.** Draw blocky, pixel-style, or modular letters on a grid, refine them with a vector pen, and export them as SVG or as an OTF font. It works for Latin, Sundanese, Arabic, and scripts you invent yourself.
 
-<a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-en.png" width="300" alt="Download for Windows"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-en.png" width="300" alt="Download for Android"></a>
+<a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-en.png" width="300" alt="Download for Windows"></a> <a href="#linux-64-bit"><img src="images/download-linux-en.png" width="300" alt="Download for Linux"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-en.png" width="300" alt="Download for Android"></a>
 
 > [!IMPORTANT]
 > **What makes it different**
@@ -28,6 +28,25 @@
 3. Keep the black window open while you work. Close it to stop the app.
 
 There is nothing else to install. If you see "Windows protected your PC", click **More info**, then **Run anyway**. It appears because the app has no digital signature.
+
+### Linux (64-bit)
+
+| Your system | Download | Install |
+|---|---|---|
+| Debian, Ubuntu, Mint | [BlokAksara-Debian.deb](BlokAksara-Debian.deb?raw=true) | `sudo apt install ./BlokAksara-Debian.deb` |
+| Arch, Manjaro, EndeavourOS | [BlokAksara-Arch.pkg.tar.zst](BlokAksara-Arch.pkg.tar.zst?raw=true) | `sudo pacman -U BlokAksara-Arch.pkg.tar.zst` |
+| Fedora | [BlokAksara-Fedora.rpm](BlokAksara-Fedora.rpm?raw=true) | `sudo dnf install ./BlokAksara-Fedora.rpm` |
+| openSUSE | [BlokAksara-Fedora.rpm](BlokAksara-Fedora.rpm?raw=true) | `sudo zypper install ./BlokAksara-Fedora.rpm` |
+| Other distributions | [BlokAksara-Linux.tar.xz](BlokAksara-Linux.tar.xz?raw=true) | Nothing to install. Extract it, then run `./open-blok-aksara.sh` in the `BlokAksara` folder |
+
+1. Download the file for your system and open a terminal in the folder where you saved it.
+2. Run the command from the table.
+3. Open **Blok Aksara** from your app menu, or type `blok-aksara` in a terminal. Your browser opens by itself.
+4. Keep the terminal window open while you work. Close it to stop the app.
+
+The packages have no digital signature. On openSUSE, choose to ignore the warning if `zypper` asks. On Fedora, add `--nogpgcheck` to the command if `dnf` refuses.
+
+Needs an x86_64 computer with glibc 2.28 or newer. ARM devices such as Raspberry Pi, and Alpine Linux, are not supported yet.
 
 ### Android 8 and up
 
@@ -67,6 +86,9 @@ If the app says that Android System WebView is too old, update it from the Play 
 
 ## Updates
 
+### Linux · 1 January 2027
+- **First packages for Linux:** Debian and Ubuntu, Arch, Fedora and openSUSE, plus a portable version. Same features as 1.2.
+
 ### 1.2 · 31 December 2026 · latest
 - **Change a document's script**, for example from Latin to Sundanese. No drawing is lost: letters without a match move to their own group.
 - **Delete documents and restore them later.** On Android this replaces permanent deletion.
@@ -82,12 +104,14 @@ If the app says that Android System WebView is too old, update it from the Play 
 - First release for Windows, then for Android
 - Block editor, split blocks, gaps, cut out, transform, tracing guides, import and export, and font families for Latin
 
-Version numbers follow the Android app. The Windows ZIP in this folder has the same features as 1.2.
+Version numbers follow the Android app. The Windows ZIP and the Linux packages in this folder have the same features as 1.2.
 
 ## Updating without losing your drawings
 
 - **Android:** install the new APK over the old one. **Don't uninstall first**, because that deletes your documents.
 - **Windows:** extract the new ZIP into a new folder, then copy `blok-aksara\dokumen` from the old version into the new one.
+- **Linux, installed package:** install the new package over the old one. Your drawings are in `~/.local/share/blok-aksara/dokumen` and stay there, even if you remove the app.
+- **Linux, portable version:** extract the new archive into a new folder, then copy `blok-aksara/dokumen` from the old version into the new one.
 
 To move drawings between a PC and a phone, choose **Export → Blok (.blok)** and open the file with **Import** on the other device.
 
@@ -101,4 +125,4 @@ To move drawings between a PC and a phone, choose **Export → Blok (.blok)** an
 
 ## Credits
 
-Made by **@bethapup**. The interface uses the [Archivo](https://github.com/Omnibus-Type/Archivo) typeface (SIL Open Font License). The Windows version includes [Node.js](https://nodejs.org). Their licenses are in `blok-aksara\licenses` inside the ZIP.
+Made by **@bethapup**. The interface uses the [Archivo](https://github.com/Omnibus-Type/Archivo) typeface (SIL Open Font License). The Windows and Linux versions include [Node.js](https://nodejs.org), and the portable Linux version also includes libatomic from Debian. Their licenses are in the `blok-aksara/licenses` folder of each download (`/opt/blok-aksara/blok-aksara/licenses` once installed on Linux).
