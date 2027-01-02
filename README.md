@@ -4,7 +4,7 @@
 
 # Blok Aksara: Blocky Font Maker
 
-**Blok Aksara is an offline font maker for Windows, Linux, and Android.** Draw blocky, pixel-style, or modular letters on a grid, refine them with a vector pen, and export them as SVG or as an OTF font. It works for Latin, Sundanese, Arabic, and scripts you invent yourself.
+**Blok Aksara is an offline font maker for Windows, Linux, and Android.** Draw blocky, pixel-style, or modular letters on a grid, refine them with a vector pen, and export them as SVG or as an OTF font. It works for Latin, Sundanese, Javanese, Balinese, Lampung, Arabic, Thai, and scripts you invent yourself.
 
 <a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-en.png" width="300" alt="Download for Windows"></a> <a href="#linux-64-bit"><img src="images/download-linux-en.png" width="300" alt="Download for Linux"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-en.png" width="300" alt="Download for Android"></a>
 
@@ -12,8 +12,8 @@
 > **What makes it different**
 > - **Blocks and vectors on one canvas.** Build the letter from blocks, then smooth it with free lines, a two-handle pen, and free cuts.
 > - **No account, no internet.** Your drawings stay on your own device.
-> - **Not just Latin.** Letter lists for Sundanese, Arabic, and Tarya Awa are included, or start empty with a script you made up.
-> - **SVG export for every script**, and four `.otf` fonts from one set of Latin drawings.
+> - **Not just Latin.** Letter lists for Sundanese, Javanese, Balinese, Lampung, Arabic, Thai, and Tarya Awa are included, or start empty with a script you made up.
+> - **Four `.otf` fonts in one ZIP** from one set of drawings, for Latin and six other scripts. Marks attach, conjuncts stack, and Arabic letters join by themselves.
 
 | Windows | Android |
 |---|---|
@@ -73,8 +73,9 @@ If the app says that Android System WebView is too old, update it from the Play 
 **Fonts and files**
 - Export to SVG, PDF, ZIP, or `.blok`. SVG and PDF files made by the app can be imported again as editable drawings
 - Import SVG from other programs, converted approximately into blocks
-- Live font preview for Latin documents, with pair-by-pair spacing corrections
-- `.otf` export in four spacing styles: Regular, Tight, Optical, and Optical Grid
+- Live font preview with pair-by-pair spacing corrections, and buttons to insert letters your keyboard doesn't have
+- `.otf` export in four spacing styles, together in one ZIP: Regular, Tight, Optical, and Optical Grid
+- Ready for Latin, Sundanese, Javanese, Balinese, Lampung, Arabic, and Thai
 
 **Documents**
 - Tracing guides behind the canvas, plus your own guide lines
@@ -82,14 +83,21 @@ If the app says that Android System WebView is too old, update it from the Play 
 - Interface in English and Indonesian
 
 > [!NOTE]
-> Font preview and `.otf` export work for **Latin documents only** for now. Other scripts can be exported as SVG or PDF and assembled in a font editor.
+> - **Lampung is not in Unicode yet.** Its fonts use private codes, so Lampung text is only readable with a font made in this app. There is no tracing guide for it either.
+> - Tarya Awa and empty documents don't have font preview or `.otf` export. They can be exported as SVG or PDF and assembled in a font editor.
 
 ## Updates
+
+### 1.3 · 2 January 2027 · latest
+- **New letter lists:** Javanese, Balinese, Lampung, and Thai.
+- **Font preview and `.otf` export for Sundanese, Javanese, Balinese, Lampung, Arabic, and Thai**, with all four styles in one ZIP. Marks, conjuncts, and joined Arabic letters are handled for you.
+- **Insert letters:** buttons in the preview for typing without a special keyboard.
+- Built-in tracing guides for Javanese, Balinese, Sundanese, and Thai.
 
 ### Linux · 1 January 2027
 - **First packages for Linux:** Debian and Ubuntu, Arch, Fedora and openSUSE, plus a portable version. Same features as 1.2.
 
-### 1.2 · 31 December 2026 · latest
+### 1.2 · 31 December 2026
 - **Change a document's script**, for example from Latin to Sundanese. No drawing is lost: letters without a match move to their own group.
 - **Delete documents and restore them later.** On Android this replaces permanent deletion.
 - Name, script, and delete now share one window behind the pencil icon.
@@ -104,7 +112,7 @@ If the app says that Android System WebView is too old, update it from the Play 
 - First release for Windows, then for Android
 - Block editor, split blocks, gaps, cut out, transform, tracing guides, import and export, and font families for Latin
 
-Version numbers follow the Android app. The Windows ZIP and the Linux packages in this folder have the same features as 1.2.
+Version numbers follow the Android app. The Windows ZIP and the Linux packages in this folder have the same features as 1.3.
 
 ## Updating without losing your drawings
 
@@ -119,10 +127,10 @@ To move drawings between a PC and a phone, choose **Export → Blok (.blok)** an
 
 **What kind of fonts can I make?** Blocky display fonts, pixel-style fonts, modular and geometric lettering, logos, and alphabets for constructed languages or fictional worlds.
 
-**Can I make a Sundanese or Arabic font?** You can draw every letter, with the letter list ready, and export SVG. Turning those into an installable font needs a separate font editor for now. Latin letters export straight to OTF.
+**Can I make a Javanese, Balinese, Sundanese, or Arabic font?** Yes. Draw the letters, open **Font preview**, then choose **Download font family (ZIP)**. You get four installable `.otf` files. Thai and Lampung work the same way.
 
 **Is this related to Unicode blocks or lists of Indonesian scripts?** No. *Blok* means block and *aksara* means script or letters in Indonesian. Here it is the name of a font creator app.
 
 ## Credits
 
-Made by **@bethapup**. The interface uses the [Archivo](https://github.com/Omnibus-Type/Archivo) typeface (SIL Open Font License). The Windows and Linux versions include [Node.js](https://nodejs.org), and the portable Linux version also includes libatomic from Debian. Their licenses are in the `blok-aksara/licenses` folder of each download (`/opt/blok-aksara/blok-aksara/licenses` once installed on Linux).
+Made by **@bethapup**. The interface uses the [Archivo](https://github.com/Omnibus-Type/Archivo) typeface, and the tracing guides use [Noto Sans](https://github.com/notofonts) Javanese, Balinese, Sundanese, and Thai (all SIL Open Font License). The Windows and Linux versions include [Node.js](https://nodejs.org), and the portable Linux version also includes libatomic from Debian. Their licenses are in the `blok-aksara/licenses` folder of each download (`/opt/blok-aksara/blok-aksara/licenses` once installed on Linux).

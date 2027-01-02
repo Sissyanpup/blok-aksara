@@ -4,7 +4,7 @@
 
 # Blok Aksara: Aplikasi Pembuat Font Kotak
 
-**Blok Aksara adalah aplikasi pembuat font (font maker) untuk Windows, Linux, dan Android, tanpa internet.** Gambar huruf kotak, bergaya piksel, atau modular di atas grid, haluskan dengan pena vektor, lalu ekspor sebagai SVG atau font OTF. Bisa untuk huruf Latin, aksara Sunda, Arab, dan aksara buatanmu sendiri.
+**Blok Aksara adalah aplikasi pembuat font (font maker) untuk Windows, Linux, dan Android, tanpa internet.** Gambar huruf kotak, bergaya piksel, atau modular di atas grid, haluskan dengan pena vektor, lalu ekspor sebagai SVG atau font OTF. Bisa untuk huruf Latin, aksara Sunda, Jawa, Bali, Lampung, Arab, Thai, dan aksara buatanmu sendiri.
 
 <a href="BlokAksara-Windows.zip?raw=true"><img src="images/download-windows-id.png" width="300" alt="Unduh untuk Windows"></a> <a href="#linux-64-bit"><img src="images/download-linux-id.png" width="300" alt="Unduh untuk Linux"></a> <a href="BlokAksara-Android.apk?raw=true"><img src="images/download-android-id.png" width="300" alt="Unduh untuk Android"></a>
 
@@ -12,8 +12,8 @@
 > **Yang membuatnya berbeda**
 > - **Balok dan vektor di satu kanvas.** Bangun hurufnya dari balok, lalu haluskan dengan garis bebas, pena dua gagang, dan potongan bebas.
 > - **Tanpa akun, tanpa internet.** Gambarmu tersimpan di perangkatmu sendiri.
-> - **Bukan cuma Latin.** Daftar huruf Sunda, Arab, dan Tarya Awa sudah tersedia. Bisa juga mulai dari kosong untuk aksara buatanmu.
-> - **Ekspor SVG untuk semua aksara**, ditambah empat font `.otf` dari satu set gambar huruf Latin.
+> - **Bukan cuma Latin.** Daftar huruf Sunda, Jawa, Bali, Lampung, Arab, Thai, dan Tarya Awa sudah tersedia. Bisa juga mulai dari kosong untuk aksara buatanmu.
+> - **Empat font `.otf` dalam satu ZIP** dari satu set gambar, untuk Latin dan enam aksara lain. Tanda menempel, pasangan tersusun, dan huruf Arab bersambung dengan sendirinya.
 
 | Windows | Android |
 |---|---|
@@ -73,8 +73,9 @@ Bila aplikasi memberi tahu bahwa Android System WebView terlalu lama, perbarui l
 **Font dan berkas**
 - Ekspor ke SVG, PDF, ZIP, atau `.blok`. SVG dan PDF buatan aplikasi ini bisa diimpor lagi dan diedit
 - Impor SVG dari program lain, yang diubah menjadi balok dengan bentuk mendekati aslinya
-- Pratinjau font langsung untuk dokumen Latin, dengan koreksi jarak per pasangan huruf
-- Ekspor `.otf` dalam empat gaya jarak: Regular, Tight, Optical, dan Optical Grid
+- Pratinjau font langsung dengan koreksi jarak per pasangan huruf, ditambah tombol untuk menyisipkan huruf yang tidak ada di keyboard
+- Ekspor `.otf` dalam empat gaya jarak sekaligus di satu ZIP: Regular, Tight, Optical, dan Optical Grid
+- Siap untuk Latin, Sunda, Jawa, Bali, Lampung, Arab, dan Thai
 
 **Dokumen**
 - Jiplakan di belakang kanvas, ditambah garis bantu buatanmu sendiri
@@ -82,14 +83,21 @@ Bila aplikasi memberi tahu bahwa Android System WebView terlalu lama, perbarui l
 - Tampilan dalam bahasa Inggris dan Indonesia
 
 > [!NOTE]
-> Pratinjau font dan ekspor `.otf` saat ini **hanya untuk dokumen Latin**. Aksara lain bisa diekspor sebagai SVG atau PDF, lalu dirakit di editor font.
+> - **Aksara Lampung belum ada di Unicode.** Font-nya memakai kode pribadi, jadi teks Lampung hanya terbaca dengan font buatan aplikasi ini. Jiplakannya juga belum ada.
+> - Dokumen Tarya Awa dan dokumen kosong belum punya pratinjau font dan ekspor `.otf`. Keduanya bisa diekspor sebagai SVG atau PDF, lalu dirakit di editor font.
 
 ## Pembaruan
+
+### 1.3 · 2 Januari 2027 · terbaru
+- **Daftar huruf baru:** Jawa, Bali, Lampung, dan Thai.
+- **Pratinjau font dan ekspor `.otf` untuk Sunda, Jawa, Bali, Lampung, Arab, dan Thai**, keempat gayanya dalam satu ZIP. Tanda, pasangan, dan sambungan huruf Arab diatur otomatis.
+- **Sisipkan huruf:** tombol di jendela pratinjau untuk mengetik tanpa keyboard khusus.
+- Jiplakan bawaan untuk Jawa, Bali, Sunda, dan Thai.
 
 ### Linux · 1 Januari 2027
 - **Paket pertama untuk Linux:** Debian dan Ubuntu, Arch, Fedora dan openSUSE, serta versi portabel. Fiturnya sama dengan 1.2.
 
-### 1.2 · 31 Desember 2026 · terbaru
+### 1.2 · 31 Desember 2026
 - **Ganti aksara dokumen**, misalnya dari Latin ke Sunda. Tidak ada gambar yang hilang: huruf tanpa padanan pindah ke kelompok tersendiri.
 - **Hapus dokumen dan kembalikan kapan saja.** Di Android, ini menggantikan hapus permanen.
 - Nama, aksara, dan hapus sekarang ada di satu jendela di balik ikon pensil.
@@ -104,7 +112,7 @@ Bila aplikasi memberi tahu bahwa Android System WebView terlalu lama, perbarui l
 - Rilis pertama untuk Windows, lalu Android
 - Editor balok, balok terbagi, celah, lubangi, transform, jiplakan, impor dan ekspor, serta keluarga font Latin
 
-Nomor versi mengikuti aplikasi Android. ZIP Windows dan paket Linux di folder ini fiturnya sama dengan 1.2.
+Nomor versi mengikuti aplikasi Android. ZIP Windows dan paket Linux di folder ini fiturnya sama dengan 1.3.
 
 ## Memperbarui tanpa kehilangan gambar
 
@@ -119,10 +127,10 @@ Untuk memindahkan gambar antara PC dan HP, pilih **Ekspor → Blok (.blok)**, la
 
 **Font seperti apa yang bisa dibuat?** Font judul yang tebal dan kotak, font bergaya piksel, huruf modular dan geometris, logo, sampai aksara untuk bahasa atau dunia fiksi buatanmu.
 
-**Bisa membuat font aksara Sunda atau Arab?** Semua hurufnya bisa digambar karena daftarnya sudah tersedia, lalu diekspor sebagai SVG. Untuk menjadikannya font yang bisa dipasang, saat ini masih perlu editor font lain. Huruf Latin bisa langsung diekspor ke OTF.
+**Bisa membuat font aksara Jawa, Bali, Sunda, atau Arab?** Bisa. Gambar hurufnya, buka **Simulasi font**, lalu pilih **Unduh keluarga font (ZIP)**. Hasilnya empat file `.otf` yang siap dipasang. Thai dan Lampung caranya sama.
 
 **Apakah ini daftar aksara Nusantara atau blok Unicode?** Bukan. Blok Aksara adalah nama aplikasi untuk membuat font dari susunan balok.
 
 ## Kredit
 
-Dibuat oleh **@bethapup**. Tampilannya memakai huruf [Archivo](https://github.com/Omnibus-Type/Archivo) (SIL Open Font License). Versi Windows dan Linux menyertakan [Node.js](https://nodejs.org), dan versi portabel Linux juga menyertakan libatomic dari Debian. Lisensinya ada di folder `blok-aksara/licenses` di tiap unduhan (`/opt/blok-aksara/blok-aksara/licenses` setelah dipasang di Linux).
+Dibuat oleh **@bethapup**. Tampilannya memakai huruf [Archivo](https://github.com/Omnibus-Type/Archivo), dan jiplakannya memakai [Noto Sans](https://github.com/notofonts) Jawa, Bali, Sunda, dan Thai (semuanya SIL Open Font License). Versi Windows dan Linux menyertakan [Node.js](https://nodejs.org), dan versi portabel Linux juga menyertakan libatomic dari Debian. Lisensinya ada di folder `blok-aksara/licenses` di tiap unduhan (`/opt/blok-aksara/blok-aksara/licenses` setelah dipasang di Linux).
